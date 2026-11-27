@@ -1,7 +1,7 @@
 
 <div align="center">
   <h1>Hey, I'm Silvia Tchivinda 👋</h1>
-  <h3>Data Engineer | Web Scraping & ETL Pipeline Specialist</h3>
+  <h3>Data Engineer | Python, SQL, PostgreSQL | Data Pipelines & Data Analytics</h3>
 </div>
 
 
