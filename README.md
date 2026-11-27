@@ -57,12 +57,6 @@ I build automated data pipelines that turn unstructured web data and APIs into c
 
 ---
 
-### 📈 GitHub Stats
-
-![https://github.com/SilviaTchivinda-lgtm](https://vercel.app)
-
----
-
 ### 📫 Connect With Me
 * **LinkedIn:** [https://www.linkedin.com/in/silvia-tchivinda/](https://linkedin.com)
 * **Email:** silvia_tatiana@live.com.pt
