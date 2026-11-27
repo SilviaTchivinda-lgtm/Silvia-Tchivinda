@@ -1,4 +1,4 @@
- Hi there, I'm Silvia Tchivinda 👋
+# Hi there, I'm Silvia Tchivinda 👋
 
 <p align="left">
   <a href="https://www.linkedin.com/in/silvia-tchivinda/" target="_blank">
