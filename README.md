@@ -1,3 +1,4 @@
+## 👩‍💻 About Me
 # Hi there, I'm Silvia Tchivinda 👋
 
 <p align="left">
@@ -13,8 +14,6 @@
 </p>
 
 ### Data Engineer | Web Scraping & ETL Pipeline Specialist
-
-## 👩‍💻 About Me
 
 Hi! I'm a **Data Engineer** with an engineering background and a growing passion for data, technology and building practical data solutions.
 
