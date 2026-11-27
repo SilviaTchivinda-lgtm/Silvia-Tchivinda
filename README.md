@@ -1,10 +1,8 @@
 
 <div align="center">
-  <h1>Hey, I'm Silvia Tchivinda 👋</h1>
+  <h1>Hey, I'm Silvia Tchivinda 👋</h1>  
   <h3>Data Engineer | Python, SQL, PostgreSQL | Data Pipelines & Data Analytics</h3>
 </div>
-
-
 
 <p align="center">
   <a href="https://www.linkedin.com/in/silvia-tchivinda/" target="_blank">
@@ -25,7 +23,7 @@
 ### Data Engineer | Web Scraping & ETL Pipeline Specialist
 
 
-Hi! I'm a **Data Engineer** with an engineering background and a growing passion for data, technology and building practical data solutions.
+I'm a **Data Engineer** with an engineering background and a growing passion for data, technology and building practical data solutions.
 
  My skills are in Python, SQL, data extraction, data cleaning, data transformation and database management through hands-on projects. I enjoy working with data, solving problems and turning raw datasets into structured, meaningful insights.
 
