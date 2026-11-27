@@ -1,6 +1,8 @@
-
 # Hey, I'm Silvia Tchivinda 👋
-
+<div align="center">
+  <h1>Hey, I'm Silvia Tchivinda 👋</h1>
+  <h3>Data Engineer | Web Scraping & ETL Pipeline Specialist</h3>
+</div>
 <a href="https://www.linkedin.com/in/silvia-tchivinda/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
 </a>
