@@ -1,5 +1,6 @@
-## 👩‍💻 About Me
-# Hi there, I'm Silvia Tchivinda 👋
+
+# Hey, I'm Silvia Tchivinda 👋
+
 
 <p align="left">
   <a href="https://www.linkedin.com/in/silvia-tchivinda/" target="_blank">
@@ -12,6 +13,9 @@
     <img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube" alt="YouTube"/>
   </a>
 </p>
+#---
+
+## 👩‍💻 About Me
 
 ### Data Engineer | Web Scraping & ETL Pipeline Specialist
 
