@@ -4,6 +4,8 @@
   <h3>Data Engineer | Web Scraping & ETL Pipeline Specialist</h3>
 </div>
 
+
+
 <p align="center">
   <a href="https://www.linkedin.com/in/silvia-tchivinda/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
@@ -16,10 +18,12 @@
   </a>
 </p>
 
+
 ---
 ## 👩‍💻 About Me
 
 ### Data Engineer | Web Scraping & ETL Pipeline Specialist
+
 
 Hi! I'm a **Data Engineer** with an engineering background and a growing passion for data, technology and building practical data solutions.
 
