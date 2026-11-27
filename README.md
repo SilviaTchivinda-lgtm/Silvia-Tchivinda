@@ -30,9 +30,6 @@ With a background in Renewable Energy Engineering and Petroleum Engineering, I b
 - Exploring data cleaning, transformation and analysis using Pandas.
 - Learning data engineering workflows, ETL processes and data pipelines.
 ---
-Data Engineering, Python automation, SQL optimisation, ETL pipelines and data management.
-
----
 
 ### 🛠️ Tech Stack & Tools
 
