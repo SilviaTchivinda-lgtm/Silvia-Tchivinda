@@ -4,7 +4,7 @@
   <a href="https://www.linkedin.com/in/silvia-tchivinda/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
-  <a href="https://github.com/Silvia-Tchivinda" target="_blank">
+  <a href="https://github.com/SilviaTchivinda-lgtm" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub"/>
   </a>
   <a href="https://www.youtube.com/@SilviaTchivinda" target="_blank">
