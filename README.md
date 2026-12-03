@@ -14,6 +14,9 @@
   <a href="https://www.youtube.com/@SilviaTchivinda" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube" alt="YouTube" />
   </a>
+    <a href="https://profile.indeed.com/?hl=en_GB&co=GB&from=gnav-homepage--homepage-frontend" target="_blank">
+    <img src="https://img.shields.io/badge/Indeed-Professional%20Profile-2164F3?style=for-the-badge&logo=indeed&logoColor=white" alt="Indeed"/>
+  </a>
 </p>
 
 
